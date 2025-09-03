@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_admin_description">This app requires device admin privileges to control device policies including locking, wiping data, and managing kiosk mode.</string>
+</resources>
